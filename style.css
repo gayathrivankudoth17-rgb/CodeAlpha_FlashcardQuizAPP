@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e47c7c;
+}
+
+.container {
+    width: 500px;
+    margin: 50px auto;
+    text-align: center;
+    background: palevioletred;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#answer {
+    color: green;
+    font-weight: bold;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+
